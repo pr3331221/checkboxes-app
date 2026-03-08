@@ -1,0 +1,36 @@
+{
+  "name": "checkboxes-app",
+  "version": "1.0.0",
+  "description": "One Thousand Checkboxes is a scaled-down learning version of the viral One Million Checkboxes project. The goal is to build a shared, interactive checkbox grid to learn real-time systems design, collaborative state management, and practical product iteration in a smaller, approachable scope.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "otel": "node scripts/run-otel-collector.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/identity": "^4.13.0",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/auto-instrumentations-node": "^0.71.0",
+    "@opentelemetry/exporter-metrics-otlp-http": "^0.213.0",
+    "@opentelemetry/exporter-trace-otlp-http": "^0.213.0",
+    "@opentelemetry/sdk-metrics": "^2.6.0",
+    "@opentelemetry/sdk-node": "^0.213.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "azurite": "^3.35.0",
+    "jsdom": "^28.1.0",
+    "supertest": "^7.2.2",
+    "vitest": "^4.0.18"
+  }
+}
